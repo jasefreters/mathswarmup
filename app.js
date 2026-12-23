@@ -909,6 +909,7 @@
       }
     },
     // Mirror lines: tap a dashed line to reflect the shape in it. A true line of symmetry lands on itself.
+    // `flip: true` is for one shape reflected onto another, where counting lines of symmetry would make no sense.
     mirror: {
       html(p, pv) {
         let s = "<svg viewBox='0 0 " + p.view[0] + " " + p.view[1] + "' class='mr' role='img' aria-label='" + esc(p.label || "Shapes with lines to test for symmetry") + "'>";
@@ -933,7 +934,7 @@
               if (on) { h += "<polygon class='mr-ghost" + (ok ? " yes" : "") + "' points='" + R.map((q) => q.map((v) => v.toFixed(1)).join(",")).join(" ") + "'/>"; if (ok) found++; }
             });
             el.querySelector("[data-mrg='" + si + "']").innerHTML = h;
-            if (Object.keys(el._on).some((k) => el._on[k] && k.startsWith(si + "-"))) out.push((sh.l ? sh.l + ": " : "") + found + " line" + (found === 1 ? "" : "s") + " of symmetry found");
+            if (Object.keys(el._on).some((k) => el._on[k] && k.startsWith(si + "-"))) out.push((sh.l ? sh.l + ": " : "") + (p.flip ? (found ? "Each shape lands exactly on the other" : "The shapes don't land on each other") : found + " line" + (found === 1 ? "" : "s") + " of symmetry found"));
           });
           el.querySelector("[data-mrread]").textContent = out.join(" · ");
         };

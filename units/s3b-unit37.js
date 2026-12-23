@@ -173,7 +173,7 @@
           type: "sr", focus: "Two-dimensional spatial structure B",
           prompt: "Has this irregular pentagon been translated, reflected or rotated? Communicate your reasoning.",
           interact: [
-            { kind: "mirror", view: [920, 260], label: "Two irregular pentagons with a dashed line between them", hint: "Predict first. Then tap the dashed mirror line to flip the shapes over it. Does each shape land exactly on the other?",
+            { kind: "mirror", flip: true, view: [920, 260], label: "Two irregular pentagons with a dashed line between them", hint: "Predict first. Then tap the dashed mirror line to flip the shapes over it. Does each shape land exactly on the other?",
               shapes: [
                 { p: [[421, 137], [298, 227], [87, 182], [22, 27], [295, 27], [421, 137], [499, 137], [625, 27], [898, 27], [833, 182], [622, 227], [499, 137]], fill: "#9FB4E8", lines: [[460, 5, 460, 255]] }] },
             { kind: "choose", rows: [
