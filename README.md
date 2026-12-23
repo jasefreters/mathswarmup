@@ -8,10 +8,12 @@ Daily maths warm-ups for **Years 3–6**, filed by the NSW sample scope and sequ
 
 | Year | Follows | Loaded |
 | --- | --- | --- |
-| Year 3 | Stage 2 – Year A | — |
-| Year 4 | Stage 2 – Year B | Term 4, Weeks 1–2 (Unit 36) |
-| Year 5 | Stage 3 – Year A | Term 4, Weeks 1–2 (Unit 16) |
-| Year 6 | Stage 3 – Year B | — |
+| Year 3 | Stage 2 – Year A | All four terms (Units 1–20) |
+| Year 4 | Stage 2 – Year B | All four terms (Units 21–40) |
+| Year 5 | Stage 3 – Year A | All four terms (Units 1–20) |
+| Year 6 | Stage 3 – Year B | All four terms (Units 21–40) |
+
+That's 80 units and 3,200 questions.
 
 Each unit is a 2-week learning sequence with 8 reviews: Monday to Thursday of each week. A fortnight with no warm-ups yet shows which unit the scope and sequence has there.
 
@@ -43,6 +45,10 @@ To change which scope-and-sequence year a class follows, edit [`config.js`](conf
 3. Add a `<script src="units/your-file.js"></script>` line in `index.html` next to the others.
 
 Every question should be hands-on. See [`CLAUDE.md`](CLAUDE.md) for which activity to use. Each question has a `type`: `mc`, `tf` or `sr`. A short response becomes interactive with an `interact` list. The part kinds are `input`, `fractions`, `sum6`, `pair`, `choose`, `select`, `order`, `numberline`, `marker`, `balance`, `classify`, `sides`, `shade`, `stack`, `sketch`, `jumps`, `pv`, `areagrid`, `angle`, `corners`, `mirror`, `plane`, `gridref`, `numchart`, `cells`, `shop`, `coins`, `combos`, `reveal`, `group`, `expr`, `pack`, `array`, `calendar`, `clock`, `turns`, `bar`, `scale`, `fold`, `bargraph` and `sentence`; the existing units show each one in use. Text can use `**bold**`, `[3/4]` for a fraction and `1[2/4]` for a mixed number.
+
+## Tests
+
+`node --test tests/*.test.js` (Node 22 and Playwright with Chromium) checks every unit and answers every question in a browser.
 
 ## Credits
 

@@ -49,3 +49,9 @@ These are the teacher's decisions so far. Apply them to all new content without 
 - **Answers:** work out and verify every answer yourself, and flag any assumption in `explain` (for example, an unlabelled length).
 - **Filing:** units go to their term and learning sequence from the scope and sequence (5 two-week sequences per term). Current mapping: Year 3 = Stage 2 A, Year 4 = Stage 2 B, Year 5 = Stage 3 A, Year 6 = Stage 3 B (`config.js`).
 - **Publishing:** commit to `main` on `jasefreters/mathswarmup` (GitHub Pages). Before pushing, run every question in a browser with its correct answer and check it passes. Bump the `?v=` stamp on every script tag in `index.html` (for example `?v=202610201104`) so browsers fetch the new files instead of cached ones.
+
+## Tests
+
+`node --test tests/*.test.js` (about 15 seconds) checks every unit's data, then answers all the questions in a browser and confirms Check accepts each one. Run it after adding or editing a unit.
+
+The `k12-*` skills assume US standards. Use the NSW syllabus and the sample scope and sequence instead, and skip any question about a US state or Common Core.
